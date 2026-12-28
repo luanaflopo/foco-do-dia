@@ -1,0 +1,10 @@
+{
+  "name": "foco-do-dia",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // SITE, EMAILS e GOOGLE_CLIENT_ID ficam no painel da Cloudflare; keep_vars impede que um deploy os apague
+  "keep_vars": true,
+  "triggers": { "crons": ["17 * * * *"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "foco-do-dia", "database_id": "0c31a89c-b139-4a05-bf6d-ae804a8be5b7" }]
+}
